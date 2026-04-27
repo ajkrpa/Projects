@@ -1,7 +1,5 @@
 % Code Name: Launch Vehicle Database
 % Author: AJ Giza
-% Email: GIZAA @my.erau.edu 
-% Class: EGR115 - Section 15
 % Date: 04/14/24
 
 clear 
